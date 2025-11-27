@@ -1,1 +1,39 @@
-/* Start coding here */
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    padding: 20px;
+  }
+  
+  .box-grey {
+    background-color: lightgrey;
+    padding: 16px;
+    border-radius: 16px;
+    height: 90vh;
+  }
+  
+  .box-black {
+    background-color: black;
+    padding: 16px;
+    height: 100%;
+  }
+  
+  .box-crimson {
+    background-color: crimson;
+    padding: 24px;
+    height: 100%;
+  }
+  
+  .content {
+    background-color: khaki;
+    padding: 30px;
+    text-align: center;
+    height: 100%;
+  }
+  
+  .content p {
+    color: black;
+    font-size: 72px;
+    margin: 0;
+  }
