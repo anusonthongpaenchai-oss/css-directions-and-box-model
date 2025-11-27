@@ -1,1 +1,44 @@
 /* Start coding here */
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+html {
+    font-size: 16px; 
+}
+
+.title-box {
+    background-color : skyblue;
+    
+}
+
+.title {
+    display: inline-block;
+    font-size: 2rem;
+    margin: 30px;
+}
+
+.box-content {
+    width: 700px;
+    margin: 30px;
+    background-color: lightgray;
+    border: 3px solid black;
+}
+
+.image-title {
+    margin: 30px;
+}
+
+.image-box {
+    margin: 30px;
+}
+
+.paragraph-box {
+    margin: 30px;
+}
+
+.content {
+    font-size: 1rem;
+}
