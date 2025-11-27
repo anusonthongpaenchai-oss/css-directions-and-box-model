@@ -1,1 +1,38 @@
-/* Start coding here */
+* {
+    block-sizing: border-block;
+}
+
+#head-bar {
+    background-color: rgb(153, 183, 201);
+    padding: 15px;
+    font-size:24px;
+    color: rgb(26, 55, 73);
+}
+
+#first {
+    background-color: rgb(177, 196, 212);
+    display: flexbox;
+    margin: 30px 950px 40px 20px;
+    padding: 5px 10px 10px 10px;
+    border: 3px solid rgb(26, 55, 73);
+}
+
+#title-bar-1 {
+    padding: 10px 10px 2px 5px;
+    color: rgb(26, 55, 73);
+    font-weight: 100;
+}
+
+#second {
+    background-color: rgb(177, 196, 212);
+    display: flexbox;
+    margin: 30px 950px 40px 20px;
+    padding: 5px 10px 10px 10px;
+    border: 3px solid rgb(26, 55, 73);
+}
+
+#title-bar-2 {
+    padding: 10px 10px 2px 5px;
+    color: rgb(26, 55, 73);
+    font-weight: 100;
+}
